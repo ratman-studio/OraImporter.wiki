@@ -1,11 +1,16 @@
 # Open Image Unity Importer
-Open Image Unity importer is an Asset Improter that imports files into Unity Editor. 
+Open Image Unity importer is an Asset Importer that imports files *.ora into Unity Editor. 
 
-### Supported File types:
+## Supported File types:
 ora - [Open Raster](https://www.openraster.org/) files
-### - In Progress
+### In Progress
 kra - Krita files
-### = plannned
+### plannned
 xcf - Gimp files 
 
-## - Road Map
+## Road Map
+### Version 0.001
+* [Done] create *.ora simple importer
+* [InProgress] create *.kra simple kra importer
+* [TODO] create simple *.xcf importer
+### Version 0.002
